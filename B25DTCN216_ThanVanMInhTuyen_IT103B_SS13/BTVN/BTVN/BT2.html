@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Quản lý Sản phẩm Chợ Tết</title>
+    <style>
+      .product {
+        border: 1px solid #ddd;
+        padding: 10px;
+        margin: 10px 0;
+        border-radius: 5px;
+        background-color: #f9f9f9;
+      }
+      .product h3 {
+        margin: 0;
+        color: #d32f2f;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Danh Sách Sản Phẩm Chợ Tết</h1>
+
+    <ul id="product-list"></ul>
+
+    <hr />
+
+    <form id="product-form">
+      <input
+        type="text"
+        id="product-name"
+        placeholder="Tên sản phẩm"
+        required
+      />
+      <input
+        type="number"
+        id="product-price"
+        placeholder="Giá (VNĐ)"
+        required
+      />
+      <button type="submit">Thêm Sản Phẩm</button>
+    </form>
+
+    <script src="./BT2.js"></script>
+  </body>
+</html>

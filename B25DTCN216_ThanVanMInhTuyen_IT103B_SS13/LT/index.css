@@ -1,0 +1,11 @@
+.content {
+  border: 1px solid red;
+  font-weight: 700;
+  line-height: 40px;
+  color: blue;
+}
+
+.dark {
+  background-color: black;
+  color: white;
+}
